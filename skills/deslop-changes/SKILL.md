@@ -1,6 +1,6 @@
 ---
 name: deslop-changes
-description: Deslop or simplify a patch or branch. Look for unnecessary complexity, assess apparent duplication or check whether a cleanup went too far. Skip general PR reviews, lint and debugging.
+description: Review a patch or branch for unnecessary complexity, or simplify it on request. Assess apparent duplication or check whether a cleanup went too far. Skip general PR reviews, lint and debugging.
 license: MIT
 ---
 
@@ -14,8 +14,10 @@ Compare a concrete alternative with leaving the change as written. What gets eas
 
 Look just as closely at what the patch took away. Did it make the code easier to live with, or merely shorter? If a guarantee seems lost, find what still upholds it or the decision that retired it. Rewriting tests and docs to match the implementation doesn't establish intent.
 
-Review by default; edit only when asked to apply changes. Point to the evidence or say what would settle the question. No findings is a valid result.
+For a review, a bare invocation or an ambiguous request, report without editing. Point to the evidence or say what would settle the question. No findings is a valid result.
 
-When editing, limit cleanup to what the patch introduced or made obsolete. Get agreement before changing behavior or a public contract. Leave unrelated work alone, and never edit or delete the user's untracked files without explicit permission.
+When asked to simplify a patch, edit only what it introduced or made obsolete. Get agreement before changing behavior or a public contract.
+
+Uncommitted work can be lost even in tracked files. Preserve unrelated edits, even in the same file. If you can't separate them from the patch, ask before editing. Never edit or delete the user's untracked files without explicit permission.
 
 Verify the affected behavior and distinguish what you ran from what you inferred. Cleanup doesn't authorize staging, committing or publishing.

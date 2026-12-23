@@ -1,6 +1,6 @@
 ---
 name: write-docs
-description: Write, revise, move, review or audit product and contributor documentation, even in mixed patches. Not for agent instructions, skill files or routine docs checks.
+description: Write, revise, move, review or audit product and contributor documentation, even in mixed patches. Skip agent instructions, skill files and tasks limited to building docs, linting them or checking links.
 license: MIT
 ---
 
@@ -16,7 +16,7 @@ Give a rule one home, but don't make readers follow a link to discover that it a
 
 Read the deletions, including your own. For each removed prerequisite, exception or guarantee, find its new home or the evidence for dropping it. Could the new wording be true even if the old promise were broken?
 
-Check that each claim holds across the versions it appears to cover. Follow the reader's route from the stated starting point. A feature can exist without being available to that reader. If code and docs disagree, establish which is wrong before changing the promise.
+Check that each claim holds across the versions it appears to cover. Follow the reader's route from the stated starting point. A feature can exist without being available to that reader. If code and docs disagree, establish which is wrong before changing the promise. A docs-only request doesn't authorize a code fix.
 
 Look beyond the diff for pages the change may have made inaccurate. After a move, search for the old path even in inline code and comments.
 

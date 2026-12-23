@@ -1,6 +1,6 @@
 ---
 name: write-tests
-description: Write, restructure or review tests. Find untested behavior and tests that pass or fail for the wrong reason. Not for routine test runs, coverage measurement or diagnosing an observed failure.
+description: Write, revise or review tests. Find untested behavior and tests that pass or fail for the wrong reason. Not for routine runs, coverage measurement or requests only to diagnose a failure.
 license: MIT
 ---
 
@@ -10,7 +10,9 @@ Before adding a case, ask what it would catch that the existing suite or a cheap
 
 Pick a plausible mistake. Where would someone relying on the contract notice it? Make sure the setup hasn't supplied the very behavior the test is meant to exercise.
 
-Derive expectations independently of the code under test. If the same mistake can shape both sides of the assertion, they can agree all the way to the wrong answer.
+Recording current behavior can reveal a change. To establish correctness, you need independent evidence. If the same mistake can shape both sides of the assertion, they can agree all the way to the wrong answer.
+
+Before updating an expectation, check whether the mismatch is the regression the test was meant to catch.
 
 Silence is evidence only if the test was listening. What tells us the unwanted effect had a chance to occur, that we'd have noticed it and that the opportunity has passed?
 
@@ -20,6 +22,6 @@ Distinguish what the contract requires from what happens to be true of this impl
 
 When reviewing, edit only on request. Show a concrete case the test would wrongly accept or reject, if there is one.
 
-When writing or revising tests, confirm the intended cases ran. Where practical, run a regression test against the broken version too. A failure for the wrong reason doesn't reproduce the bug.
+When writing or revising tests, confirm the intended cases ran. Where practical, also run a regression test against an isolated copy of the broken version. Don't stash or revert the user's work to do this. A failure for the wrong reason doesn't reproduce the bug.
 
 Distinguish what you observed from what you predict. A request for tests alone doesn't authorize a fix.
