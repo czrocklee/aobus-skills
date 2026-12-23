@@ -16,3 +16,7 @@ Six independent [Agent Skills](https://agentskills.io/specification) from [Aobus
 - [create-skill](skills/create-skill/SKILL.md) — Consider what skills and project instructions bring to mind and what they might obscure.
 
 Keep the [MIT license](LICENSE) with each skill you redistribute.
+
+## Versioning
+
+The collection follows [Semantic Versioning](https://semver.org/). Each skill's name, directory path, purpose and permission boundaries form its public API.
